@@ -209,7 +209,7 @@ export class TrustedTypesEnforcer {
    * Wraps HTML sinks with an enforcement setter, which will enforce
    * trusted types and do logging, if enabled.
    *
-   * Every HTML sink is feature tested for existance first and TT is
+   * Every HTML sink is feature tested for existence first and TT is
    * enforced only when it exists. This is becuase the polyfill can work
    * with emulated window-like objects, which might not be fully compatible
    * with browser DOM.
